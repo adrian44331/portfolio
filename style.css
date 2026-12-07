@@ -155,10 +155,8 @@ body {
   font-size: 1rem;
   line-height: 1.55;
 
-  display: -webkit-box;
-  -webkit-line-clamp: 4; /* 4 sor */
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  overflow: visible;
+  max-height: none;
 }
 
 .skills-list {
