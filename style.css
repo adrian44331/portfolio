@@ -154,10 +154,12 @@ body {
   color: #4b5563;
   font-size: 1rem;
   line-height: 1.55;
-  overflow: visible;
-  max-height: none;
-}
 
+  display: -webkit-box;
+  -webkit-line-clamp: 4; /* 4 sor */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
 .skills-list {
   list-style: none;
